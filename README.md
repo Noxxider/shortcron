@@ -30,7 +30,7 @@ The MP4 appears in `./shorts/<title>/`.
 - Posting is a local plan only.
 - Images are flat vector art by default; stock photos need a free Pexels key.
 - Tested on Windows. Mac and Linux are not tested yet.
-- Voices: Azure Speech (your own key) for paid use; the free edge voice is for tests only.
+- Voice: included with your licence (Azure Speech, no account needed). You can use your own Azure key instead.
 
 ## What is in this repo
 Only the free, open parts: the agent skill (`skills/faceless-shorts/SKILL.md`), MCP config examples (`.mcp.json`, `codex/`) and the demo. The Shortcron server (script, voice, captions, render, scheduling) is a separate paid package and is **not** in this repo. The skill and config files are MIT licensed (`LICENSE`).
