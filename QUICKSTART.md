@@ -14,5 +14,5 @@ Ask Claude Code or Codex for a faceless short. Get a captioned 9:16 MP4 and a po
 The MP4 appears in `./shorts/<title>/`. Ask for "tomorrow 6pm" and it saves a plan to a local file. Nothing is uploaded.
 
 **Tips:** one idea per short; hook in the first line; ask for 10 shorts at once to use batch mode; watch every video before you post it.
-**Honest limits:** posting is a local plan only; images are flat vector art by default; the voice is included with your licence; only the script text goes online, for the voice.
+**Honest limits:** posting is a local plan only; scenes are words only by default (add your own pictures, or stock photos with a free Pexels key); the voice is included with your licence; only the script text goes online, for the voice.
 Questions: hello@shortcron.com

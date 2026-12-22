@@ -18,7 +18,7 @@ Tools (MCP server `shortcron`): `script_short`, `make_short`, `queue_post`.
    - Last scene: payoff or a short call to follow.
    - No invented statistics, quotes or studies. Facts only if you are sure.
 2. **Render.** `make_short(script, style="plain"|"dark", voice=...)`. Takes 40-80 s. The look is plain on purpose:
-   a flat page, big plain headline, one real image per scene, captions with the spoken word in one accent colour;
+   a flat page, big plain headline, the user's own picture in a scene when there is one, captions with the spoken word in one accent colour;
    no underlines, counters, emoji, gradients or glows. Images: pass `background_images` (the user's own photos or
    app screenshots: best), or `art="stock"` (Pexels, needs `PEXELS_API_KEY`); `art="auto"` (default) uses stock
    when the key is set and text-only scenes otherwise; `art="generate"` draws flat illustrations (about $0.04). Voices: `en-US-AndrewNeural`

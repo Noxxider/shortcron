@@ -4,11 +4,11 @@ Ask Claude Code or Codex for a faceless short. Get a captioned 9:16 MP4 and a po
 
 ![demo](assets/demo.gif)
 
-[Watch the 25 s demo (MP4)](assets/demo.mp4)
+[Watch the 13 s demo (MP4)](assets/demo.mp4)
 
 ## What you get
 - `script_short`: Claude writes a 20-34 s script (or you give one).
-- `make_short`: voice, one image per scene, word-by-word captions, 1080x1920 MP4 (about a minute on a normal PC).
+- `make_short`: voice, one scene per line (words, or your own pictures), word-by-word captions, 1080x1920 MP4 (about a minute on a normal PC).
 - `queue_post`: a schedule in plain words ("tomorrow 6pm") written to a local plan. Nothing is uploaded.
 - 10 starter templates (tips, facts, story and more) and batch mode.
 
@@ -28,7 +28,7 @@ The MP4 appears in `./shorts/<title>/`.
 
 ## Honest limits
 - Posting is a local plan only.
-- Images are flat vector art by default; stock photos need a free Pexels key.
+- Scenes are words only by default. Add your own pictures, or stock photos with a free Pexels key.
 - Tested on Windows. Mac and Linux are not tested yet.
 - Voice: included with your licence (Azure Speech, no account needed). You can use your own Azure key instead.
 
