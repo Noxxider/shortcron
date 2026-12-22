@@ -12,7 +12,7 @@ VERSION = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encodin
 DATA = Path(os.environ.get("SHORTCRON_PLUGIN_DATA") or Path.home() / ".shortcron" / "plugin")
 HOME = Path(os.environ.get("SHORTCRON_HOME") or Path.home() / ".shortcron")
 WHEEL = f"shortcron-{VERSION}-py3-none-any.whl"
-WHEEL_SHA256 = "e671d4cf34323b9a196a171d9d5b5aa5c3006c5ae137825d5827c08cfff97abc"
+WHEEL_SHA256 = "24721724c912c399b025bf39da639df82d998ab2dd89795e11140a811d2bd904"
 SITE = "https://app.shortcron.com"
 if re.fullmatch(r"http://127\.0\.0\.1:\d+", os.environ.get("SHORTCRON_DOWNLOAD_URL", "")):   # our own tests; no other address is accepted
     SITE = os.environ["SHORTCRON_DOWNLOAD_URL"]
