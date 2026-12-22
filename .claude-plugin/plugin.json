@@ -1,0 +1,26 @@
+{
+  "name": "shortcron",
+  "version": "0.1.1",
+  "description": "Ask for a faceless short in plain words and get a finished vertical video: script, voice, a drawing in every scene, word-by-word captions. Made on your computer. Needs a licence key (7-day free trial).",
+  "author": { "name": "Shortcron", "email": "hello@shortcron.com", "url": "https://shortcron.com" },
+  "homepage": "https://shortcron.com",
+  "repository": "https://github.com/Noxxider/shortcron",
+  "license": "MIT",
+  "keywords": ["video", "shorts", "faceless", "tiktok", "youtube-shorts", "captions", "voiceover", "mcp"],
+  "userConfig": {
+    "licence_key": {
+      "type": "string",
+      "title": "Shortcron key",
+      "description": "From your Shortcron email, it starts with SC1. No key yet? Leave this empty, or start the 7-day free trial at https://shortcron.com/#pricing",
+      "sensitive": true,
+      "required": false
+    }
+  },
+  "mcpServers": {
+    "shortcron": {
+      "command": "uv",
+      "args": ["run", "--no-project", "--python", ">=3.11,<3.15", "${CLAUDE_PLUGIN_ROOT}/launch.py"],
+      "env": { "SHORTCRON_PLUGIN_DATA": "${CLAUDE_PLUGIN_DATA}", "SHORTCRON_PLUGIN_KEY": "${user_config.licence_key}" }
+    }
+  }
+}

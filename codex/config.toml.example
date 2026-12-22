@@ -1,9 +1,11 @@
-# Add to ~/.codex/config.toml (not done automatically). Needs the Shortcron package installed (see README, step 2),
-# which puts a `shortcron` command on your PATH. Or: codex mcp add shortcron -- shortcron
+# Add to ~/.codex/config.toml (not done automatically). Needs uv (https://docs.astral.sh/uv/).
+# From a local copy of this repo (run codex from that folder), or replace "." with the repo's path or git URL.
+# Or: codex mcp add shortcron -- uvx --from <path to this repo> shortcron
 # Scripted runs: codex exec "..." < /dev/null  (otherwise it waits on stdin).
 [mcp_servers.shortcron]
-command = "shortcron"
-args = []
+command = "uvx"
+args = ["--from", ".", "shortcron"]
+env = { SHORTCRON_COST_LOG = "cost.log" }
 startup_timeout_sec = 60
 tool_timeout_sec = 300
 # Lets unattended runs (codex exec) call the tools. None of them publish: queue_post only writes a plan.

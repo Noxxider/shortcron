@@ -1,7 +1,9 @@
 ## Faceless shorts (shortcron MCP)
-When asked for a short / reel / TikTok video: write a 4-7 scene script (hook first, 55-95 words, each scene
-`say` <= 22 words, `show` <= 5 words, plain words, no emoji), or call `script_short(topic)`. Then call
-`make_short(script)` (plain style; pass the user's own photos or screenshots as `background_images` if there are any)
-and give the user the MP4 path. Only call `queue_post` when the user asks to schedule; it plans, never publishes.
+When asked for a short / reel / TikTok video: write a 4-7 scene script (hook first: offer 3 hook options, mark your pick, use it if the user does not choose, about 3.4 spoken words a second, so 70 words = 20 s and 100 = 30 s, each scene
+`say` <= 22 words, `show` <= 5 words, plain words, no emoji), or call `script_short(topic)`. Then draw
+one picture per scene yourself, as SVG in the scene's `drawing` field (the rules are in that field of `make_short`; no key, no extra
+cost), or put the path of the user's own photo or screenshot in the scene's `image`. Then call `make_short(script)` (plain style),
+look once at the `stills` image in the result, fix a drawing nobody could name and render again (at most once). For several shorts, one
+`make_short` call each, not `make_batch` (it has no drawings). Then give the user the MP4 path. Only call `queue_post` when the user asks to schedule; it plans, never publishes.
 The shortcron tools load a few seconds after the session starts. If `make_short` is not in your tool list yet,
 wait 15 seconds (for example `Start-Sleep 15` or `sleep 15`) and look again before saying it is missing.

@@ -1,0 +1,13 @@
+{
+  "name": "shortcron",
+  "owner": { "name": "Shortcron", "email": "hello@shortcron.com" },
+  "description": "Faceless shorts made inside Claude Code.",
+  "plugins": [
+    {
+      "name": "shortcron",
+      "source": "./",
+      "description": "Ask for a faceless short in plain words and get a finished vertical video, made on your computer.",
+      "category": "media"
+    }
+  ]
+}
