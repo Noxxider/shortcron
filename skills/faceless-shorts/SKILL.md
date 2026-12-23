@@ -9,7 +9,7 @@ Tools (MCP server `shortcron`): `script_short`, `make_short`, `queue_post`.
 
 **No `make_short` in your tools?** The server may still be starting: wait 15 seconds and look again. If you see Shortcron's `setup` tool,
 call it and pass on its one next step. If neither is there, `uv` is missing: ask the user if you may run `winget install astral-sh.uv Gyan.FFmpeg`
-(Mac: `brew install uv ffmpeg`; Linux: `sudo apt install ffmpeg`, then `curl -LsSf https://astral.sh/uv/install.sh | sh`), then ask them to restart Claude Code. Never send the user to read a guide.
+(Mac: `brew install uv ffmpeg`; Linux: `sudo apt install ffmpeg pipx`, then `pipx install uv` and `pipx ensurepath`), then ask them to open a new terminal and restart Claude Code. Never send the user to read a guide.
 
 ## Flow
 1. **Script.** Either write it yourself from the material you have (best when the user gave a file, repo,
