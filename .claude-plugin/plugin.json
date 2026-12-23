@@ -1,6 +1,6 @@
 {
   "name": "shortcron",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ask for a faceless short in plain words and get a finished vertical video: script, voice, a drawing in every scene, word-by-word captions. Made on your computer. Needs a licence key (7-day free trial).",
   "author": { "name": "Shortcron", "email": "hello@shortcron.com", "url": "https://shortcron.com" },
   "homepage": "https://shortcron.com",

@@ -17,7 +17,10 @@ Paste this line in Claude Code:
 
 When it asks for your key, paste it from your Shortcron email (you can also do that later, in the chat). Then type:
 
-> Make me a 30-second faceless short about why houseplants keep dying, for busy renters.
+> Make me a 20-second faceless short about why houseplants die, for busy renters.
+>
+> Use the Shortcron tools. Show me the script first and wait for my OK.
+> If Shortcron is not connected, stop and tell me to get it at https://shortcron.com.
 
 If something is missing, Claude tells you the one next step. The MP4 appears in `./shorts/<title>/`.
 
@@ -27,7 +30,7 @@ The tools need [uv](https://docs.astral.sh/uv/) and ffmpeg. To install both on W
 
 ## Install in Codex
 1. `winget install astral-sh.uv Gyan.FFmpeg`, then open a new terminal.
-2. Download the zip from your Shortcron email, unzip it, and in that folder run `uv tool install ./shortcron-0.1.1-py3-none-any.whl`
+2. Download the zip from your Shortcron email, unzip it, and in that folder run `uv tool install ./shortcron-0.1.2-py3-none-any.whl`
 3. `shortcron activate <your key>`
 4. `codex mcp add shortcron -- shortcron`, and add `codex/AGENTS.md.snippet` to your `AGENTS.md`.
 
@@ -45,7 +48,7 @@ The tools need [uv](https://docs.astral.sh/uv/) and ffmpeg. To install both on W
 ## What is in this repo, and what it runs
 The free, open parts (MIT): the skill, the plugin files and the Codex examples. The video tools are a separate paid package.
 - **Install:** the plugin runs `launch.py` with uv. The first time, it downloads one file from app.shortcron.com with your key and checks it against the SHA-256 written in `launch.py`. The packages it needs come from PyPI, at the exact versions and hashes in `requirements.txt`. Everything goes into the plugin's own data folder.
-- **Sent online:** your key (download, voice, renewal) and your script text, to app.shortcron.com, which makes the voice with Microsoft Azure. The video itself is made on your computer. [Privacy](https://shortcron.com/privacy)
-- **Saved:** your key in `~/.shortcron`, your videos in `./shorts/`. No hooks, and nothing is posted. This version sends no usage data; if that changes, the privacy page says what is sent and how to turn it off.
+- **Sent online:** your key (download, voice, renewal) and the spoken words of your script, to app.shortcron.com, which makes the voice with Microsoft Azure. The video itself is made on your computer. [Privacy](https://shortcron.com/privacy)
+- **Saved:** your key in `~/.shortcron`, your videos in `./shorts/`. No hooks, and nothing is posted. The tools send no usage data.
 
 Questions: hello@shortcron.com

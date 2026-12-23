@@ -12,7 +12,9 @@ VERSION = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encodin
 DATA = Path(os.environ.get("SHORTCRON_PLUGIN_DATA") or Path.home() / ".shortcron" / "plugin")
 HOME = Path(os.environ.get("SHORTCRON_HOME") or Path.home() / ".shortcron")
 WHEEL = f"shortcron-{VERSION}-py3-none-any.whl"
-WHEEL_SHA256 = "24721724c912c399b025bf39da639df82d998ab2dd89795e11140a811d2bd904"
+WHEEL_SHA256 = "fc77d3e017ad5288226247c1a25b76cc97a0a54a30cc82de82005762b4587a56"
+if os.name != "nt":   # an app opened from the Mac's Dock gets a short PATH without Homebrew's folder, where uv and ffmpeg are
+    os.environ["PATH"] = os.pathsep.join([os.environ.get("PATH", ""), "/opt/homebrew/bin", "/usr/local/bin", str(Path.home() / ".local/bin")])
 SITE = "https://app.shortcron.com"
 if re.fullmatch(r"http://127\.0\.0\.1:\d+", os.environ.get("SHORTCRON_DOWNLOAD_URL", "")):   # our own tests; no other address is accepted
     SITE = os.environ["SHORTCRON_DOWNLOAD_URL"]

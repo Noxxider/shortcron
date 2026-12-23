@@ -9,7 +9,7 @@ Tools (MCP server `shortcron`): `script_short`, `make_short`, `queue_post`.
 
 **No `make_short` in your tools?** The server may still be starting: wait 15 seconds and look again. If you see Shortcron's `setup` tool,
 call it and pass on its one next step. If neither is there, `uv` is missing: ask the user if you may run `winget install astral-sh.uv Gyan.FFmpeg`
-(Mac: `brew install uv ffmpeg`), then ask them to restart Claude Code. Never send the user to read a guide.
+(Mac: `brew install uv ffmpeg`; Linux: `sudo apt install ffmpeg`, then `curl -LsSf https://astral.sh/uv/install.sh | sh`), then ask them to restart Claude Code. Never send the user to read a guide.
 
 ## Flow
 1. **Script.** Either write it yourself from the material you have (best when the user gave a file, repo,
@@ -80,6 +80,8 @@ let them pick. Use a template when the user names one or asks for a starter. The
 whole flow; `quick_tips`, `surprising_facts` and `short_story` are shortcuts for three of them.
 
 ## Licence
+**What goes online, if the user asks:** the spoken words and the key, to app.shortcron.com, for the voice (Microsoft Azure makes it, we do not store the text). Shortcron sends no usage data. `settings` has the full list.
+
 If a tool answers that the trial has ended or the key has a problem, tell the user that message as it is. When the user
 gives you a key (it starts with "SC1."), call `activate_license(key)`. Make_short adds a `license` line during the trial: mention it once.
 
